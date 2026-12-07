@@ -1,9 +1,11 @@
 {
   "header": {
-    "resume": "Download resume",
-    "portfolio": "Portfolio",
-    "about": "About me",
+    "resume": "CV",
+    "portfolio": "Projects",
+    "outcomes": "Outcomes",
+    "about": "About",
     "stack": "Stack",
+    "contact": "Contact",
     "settings": "Settings"
   },
   "settings": {
@@ -12,62 +14,121 @@
     "dark": "Dark mode"
   },
   "jumbo": {
-    "greeting": "Hi! My name is ",
-    "name": "Mauricio Ocampo",
-    "toBe": ". I'm an ",
-    "engineering": "Electronic Engineer",
-    "and": " and ",
-    "developer": "Fullstack Developer",
-    "complement": ". I work with passion, a great attitude, and always give my best to help others."
+    "name": "José Mauricio Ocampo",
+    "role": "OT/IT Convergence Engineer · Industrial Automation & IIoT",
+    "support": "Electronic engineer who connects the plant floor to IT systems — 15+ years on a 24/7 automotive line, now shipping multi-tenant industrial SaaS and a public OT/IT telemetry lab.",
+    "ctaCv": "Download CV",
+    "ctaProjects": "View proof projects",
+    "ctaContact": "Contact"
   },
   "portfolio": {
-    "title": "Portfolio",
-    "description": "Explore my portfolio and see what I’ve built. I hope you like it as much as I enjoyed creating it!",
+    "title": "Proof projects",
+    "description": "Four case studies that close the OT→IT loop: a shipped industrial product, a public telemetry lab, plant-floor outcomes, and high-risk operations software.",
     "projects": {
-      "title1": "Smart-Pocket - Garage Sale",
-      "skills": "Skills:",
-      "description1": "Garage sale app where you can buy and sell used goods. You can check with the owner about products via WhatsApp. Created with React and Tailwind CSS.",
-      "githubButton": "GitHub",
-      "previewButton": "Preview",
-      "smartPocketBackend": "Smart Pocket - Backend API",
-      "smartPocketBackendDescription": "REST API powering inventory and sales management for small businesses. Manages products, categories and user authentication. Currently in production with an active client.",
-
-      "smartPocketFrontend": "Smart Pocket - Frontend",
-      "smartPocketFrontendDescription": "Web interface for product visualization and management. Features admin panel with full CRUD, public catalog with search, filters and WhatsApp integration for customer inquiries.",
-
-      "permitManagement": "Permit Management Demo",
-      "permitManagementDescription": "Digital management system for work-at-heights permits in occupational safety. Creates permits, captures digital signatures, generates PDF documents and tracks status (pending/completed).",
-      "zetinoxWebsite": "Zetinox S.A.S Website",
-      "zetinoxWebsiteDescription": "Implementation of a corporate WordPress website for Zetinox, highlighting product presentation, fully responsive design, and optimization for content self-management."
+      "skills": "Stack / protocols:",
+      "githubButton": "Repo",
+      "previewButton": "Demo",
+      "detailsButton": "Details",
+      "problemLabel": "Problem / context",
+      "builtLabel": "What I built or owned",
+      "stackLabel": "Stack / protocols",
+      "outcomeLabel": "Outcome or status",
+      "askill": {
+        "title": "Askill — Multi-tenant industrial platform",
+        "problem": "Plants need HSE/SST, CMMS, and IIoT in one system with multi-tenancy, RBAC, and auditability — without a custom stack per customer.",
+        "built": "Founder and architect of industrial SaaS (HSE/SST, asset/CMMS, IIoT) with module entitlements, HTTPS edge ingest, and permits with digital signatures, kiosk PIN, and hash-backed traceability.",
+        "stack": "Next.js, TypeScript, Prisma/PostgreSQL, NextAuth, AWS Amplify, S3; HTTPS edge/gateway ingest into the IIoT module.",
+        "outcome": "Shipped product with a public site. Framed as personal product evidence — not an Askill sales page.",
+        "description": "Founder and architect of multi-tenant industrial SaaS (HSE/SST, CMMS, IIoT): entitlements, RBAC, HTTPS edge ingest, and digital-signature permits with hash-backed traceability. Shipped product evidence."
+      },
+      "telemetry": {
+        "title": "OT/IT Telemetry Lab",
+        "problem": "There is little public, reproducible evidence of a real OT-to-IT bridge for critical-motor health — beyond web-only demos.",
+        "built": "Author of the published framework: Modbus TCP → Node-RED → Mosquitto (TLS, ACL) → TimescaleDB → Grafana, with OPC UA quality vocabulary and Docker ot-net / it-net split.",
+        "stack": "Modbus TCP (published path), MQTT TLS/ACL, Node-RED, TimescaleDB, Grafana, Docker; earlier Prosys OPC UA lab.",
+        "outcome": "Public repo and documented architecture — proof that I am not only a web developer.",
+        "description": "Published telemetry framework for critical-motor health: Modbus TCP → Node-RED → Mosquitto (TLS/ACL) → TimescaleDB → Grafana, with OPC UA quality vocabulary and split OT/IT Docker networks."
+      },
+      "suzuki": {
+        "title": "Suzuki — Plant outcomes (2007–2022)",
+        "problem": "A 24/7 automotive line demanded lower cycle time, better energy and availability, and technical leadership across welding cells and industrial networks.",
+        "built": "Head of Maintenance & Automation (earlier supervisor/technician): Yaskawa + Panasonic welding cells on Mitsubishi PLCs / CC-Link; Ethernet/IP, Modbus, CC-Link; 15+ VFDs; led 20+ technicians; FAT JP/ES/BR/MX.",
+        "stack": "Mitsubishi / CC-Link, Ethernet/IP, Modbus, Yaskawa, Panasonic, VFDs, TPM/RCM, schematics and commissioning.",
+        "outcome": "−30% cycle time; >20% certified energy savings; +15% availability. No public repo — details on request / in the CV.",
+        "description": "Head of Maintenance & Automation: Yaskawa/Panasonic welding cells on Mitsubishi/CC-Link (−30% cycle); Ethernet/IP, Modbus, CC-Link; 15+ VFDs (>20% energy); TPM/RCM (+15% availability); 20+ technicians; FAT JP/ES/BR/MX."
+      },
+      "zetinox": {
+        "title": "Zetinox — Operations platform & high-risk permits",
+        "problem": "Industrial operations relied on paper high-risk permits, with friction, errors, and weak traceability across HR, purchasing, commercial, and HSE.",
+        "built": "Operations platform (HR, purchasing, commercial, HSE) with 100% digital high-risk permits: roles, signatures, status tracking, and a paperless production workflow.",
+        "stack": "React, Node.js, TypeScript, Express, PostgreSQL. (Zetinox WordPress corporate site is a separate delivery, not this proof.)",
+        "outcome": "Paperless high-risk permits in production; public permits-flow demo available.",
+        "description": "Operations platform (HR, purchasing, commercial, HSE) with 100% paperless high-risk permits. Stack: React, Node.js, TypeScript, Express, PostgreSQL — distinct from the WordPress corporate site."
+      }
     }
   },
+  "outcomes": {
+    "title": "Plant outcomes — Suzuki",
+    "description": "Quantified results from 15+ years leading maintenance and automation on a 24/7 automotive line. Differentiator versus bootcamp-only IIoT portfolios.",
+    "metrics": {
+      "cycleTime": {
+        "value": "−30%",
+        "label": "Cycle time on Yaskawa + Panasonic welding cells (Mitsubishi PLCs / CC-Link)"
+      },
+      "energy": {
+        "value": ">20%",
+        "label": "Certified energy savings across 15+ VFDs"
+      },
+      "availability": {
+        "value": "+15%",
+        "label": "Availability via TPM / RCM programs"
+      },
+      "team": {
+        "value": "20+",
+        "label": "Technicians led in maintenance and automation"
+      },
+      "fat": {
+        "value": "JP / ES / BR / MX",
+        "label": "Multi-country FAT and commissioning"
+      },
+      "years": {
+        "value": "15+",
+        "label": "Years on a 24/7 automotive line (2007–2022)"
+      }
+    },
+    "footnote": "Redacted topology and schematics available on request; see also the CV."
+  },
   "about": {
-    "title": "About me",
-    "introduction": "I'm an",
-    "electronicEngineer": "electronics engineer ",
-    "fragment1": "with experience in industrial automation and maintenance, where I",
-    "leadership": "led technical teams ",
-    "fragment1b": "and developed a key skill: solving",
-    "criticalProblems": "critical problems under pressure",
-    "fragment2": ". In that industry, a system failure stops production. I learned to analyze quickly, optimize processes, and ensure solutions work",
-    "reliable": "reliably.",
-    "fragment3": " The transition to ",
-    "webDevelopment": "web development ",
-    "fragment4": "was natural. The same automation principles —efficiency, scalability, and reliability— I now apply building",
-    "fullstackApps": "fullstack applications",
-    "fragment5": ". I specialize in",
-    "stack": "JavaScript, React, and Node.js",
-    "fragment6": ", focusing on creating solutions that actually work in production.",
-    "fragment7": "Currently, I have projects deployed with",
-    "realClients": "real clients",
-    "fragment8": ", where I combine my technical expertise with the ability to understand business needs. I'm particularly interested in projects where technology solves",
-    "tangibleProblems": "tangible problems.",
-    "fragment9": "I'm looking for opportunities where I can bring my unique perspective:",
-    "uniquePerspective": "electronic engineer with an optimization mindset and modern fullstack skills",
-    "fragment10": "."
+    "title": "About",
+    "p1": "Electronic engineer with 15+ years closing the loop between the plant floor and IT systems. At Suzuki I led maintenance and automation on a 24/7 automotive line: industrial networks, robotic cells, VFDs, and asset reliability under production pressure.",
+    "p2": "That same discipline — availability, traceability, solutions that cannot fail on the floor — carried into software. I founded Askill as product-ownership proof: multi-tenant industrial SaaS (HSE/SST, CMMS, IIoT) in production, not portfolio demos alone.",
+    "p3": "I am targeting OT/IT convergence, IIoT, industrial digitalization, and connectivity roles — remote OK; travel for commissioning OK. I speak PLC and protocol language as fluently as TypeScript, PostgreSQL, and cloud deploy."
   },
   "stack": {
-    "title": "My Web Development Stack",
-    "description": "Modern frameworks and tools with which I develop my web applications efficiently and scalably."
+    "title": "Capability map",
+    "description": "Operational depth across OT, asset reliability, and industrial software — not a logo grid alone.",
+    "ot": {
+      "title": "OT / telemetry",
+      "items": "Modbus TCP, MQTT (TLS/ACL), Node-RED, TimescaleDB, Grafana, Docker, signal quality (OPC UA status model), industrial networks (CC-Link, EtherNet/IP, Modbus), Mitsubishi/Unitronics, Yaskawa/Panasonic integration, VFDs, schematics, commissioning/retrofit"
+    },
+    "reliability": {
+      "title": "Asset reliability",
+      "items": "TPM, RCM, criticality, RCA, OEE, availability, cycle time, training/standards"
+    },
+    "software": {
+      "title": "Software & cloud",
+      "items": "TypeScript, React, Next.js, Node, Express, PostgreSQL, Prisma, NextAuth, Vitest/Playwright, AWS Amplify/S3, Vercel/Render/Neon for demos"
+    },
+    "depthNote": "Depth: production · lab · in progress: CODESYS"
+  },
+  "contact": {
+    "title": "Contact",
+    "availability": "Open to remote roles; travel for commissioning OK.",
+    "location": "Pereira, Risaralda, Colombia",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub",
+    "whatsappLabel": "WhatsApp"
   }
 }

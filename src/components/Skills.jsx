@@ -2,6 +2,20 @@ import React from "react";
 import TranslationWrapper from "./TranslationWrapper";
 import AnimatedJumbo from "./AnimatedJumbo";
 
+const COLUMNS = [
+  { id: "ot", titleKey: "stack.ot.title", itemsKey: "stack.ot.items" },
+  {
+    id: "reliability",
+    titleKey: "stack.reliability.title",
+    itemsKey: "stack.reliability.items",
+  },
+  {
+    id: "software",
+    titleKey: "stack.software.title",
+    itemsKey: "stack.software.items",
+  },
+];
+
 const Skills = () => {
   return (
     <section
@@ -11,95 +25,31 @@ const Skills = () => {
       <div className="flex w-full flex-1 flex-col text-center md:text-left">
         <AnimatedJumbo>
           <h1 className="text-shadow-light dark:text-shadow mb-8 mt-4 text-3xl font-bold italic text-slate-800 dark:text-white md:text-[40px]">
-            {<TranslationWrapper translationKey="stack.title" />}
+            <TranslationWrapper translationKey="stack.title" />
           </h1>
         </AnimatedJumbo>
-        <p className="mb-20 text-sm font-normal text-slate-800 dark:text-gray-300 md:text-xl">
-          {<TranslationWrapper translationKey="stack.description" />}
+        <p className="mb-12 text-sm font-normal text-slate-800 dark:text-gray-300 md:text-xl">
+          <TranslationWrapper translationKey="stack.description" />
         </p>
 
-        <div className="text-shadow-light dark:text-shadow grid w-full flex-1 grid-cols-2 gap-8 text-slate-800 dark:text-gray-300 md:grid-cols-4">
-          <AnimatedJumbo>
-            <div className="flex flex-col items-center">
-              <img
-                src="https://res.cloudinary.com/smartpocket/image/upload/v1744844558/porfolio/react_r7bgfo.svg"
-                className="h-16 w-16"
-                alt="React logo"
-              />
-              <p className="mt-3 text-sm md:text-base">React.js</p>
-            </div>
-          </AnimatedJumbo>
-          <AnimatedJumbo>
-            <div className="flex flex-col items-center">
-              <img
-                src="https://res.cloudinary.com/smartpocket/image/upload/v1744844565/porfolio/javascript_cxa1hd.svg"
-                className="h-16 w-16"
-                alt="JavaScript logo"
-              />
-              <p className="mt-3 text-sm md:text-base">JavaScript</p>
-            </div>
-          </AnimatedJumbo>
-          <AnimatedJumbo>
-            <div className="flex flex-col items-center">
-              <img
-                src="https://res.cloudinary.com/smartpocket/image/upload/v1744844549/porfolio/nodejs_pwvwid.svg"
-                className="h-16 w-16"
-                alt="Node.js logo"
-              />
-              <p className="mt-3 text-sm md:text-base">Node.js</p>
-            </div>
-          </AnimatedJumbo>
-          <AnimatedJumbo>
-            <div className="flex flex-col items-center">
-              <img
-                src="https://res.cloudinary.com/smartpocket/image/upload/v1744844537/porfolio/postgresql_ybzlqh.svg"
-                className="h-16 w-16"
-                alt="PostgreSQL logo"
-              />
-              <p className="mt-3 text-sm md:text-base">PostgreSQL</p>
-            </div>
-          </AnimatedJumbo>
-          <AnimatedJumbo>
-            <div className="flex flex-col items-center">
-              <img
-                src="https://res.cloudinary.com/smartpocket/image/upload/v1744844508/porfolio/express_mp0flx.svg"
-                className="h-16 w-16"
-                alt="Express.js logo"
-              />
-              <p className="mt-3 text-sm md:text-base">Express.js</p>
-            </div>
-          </AnimatedJumbo>
-          <AnimatedJumbo>
-            <div className="flex flex-col items-center">
-              <img
-                src="https://res.cloudinary.com/smartpocket/image/upload/v1744844589/porfolio/tailwindcss-mark.d52e9897_dbg6bu.svg"
-                className="h-16 w-16"
-                alt="Tailwind CSS logo"
-              />
-              <p className="mt-3 text-sm md:text-base">Tailwind CSS</p>
-            </div>
-          </AnimatedJumbo>
-          <AnimatedJumbo>
-            <div className="flex flex-col items-center">
-              <img
-                src="https://res.cloudinary.com/smartpocket/image/upload/v1744844469/porfolio/typescript_jaabhl.svg"
-                className="h-16 w-16"
-                alt="TypeScript logo"
-              />
-              <p className="mt-3 text-sm md:text-base">TypeScript</p>
-            </div>
-          </AnimatedJumbo>
-          <AnimatedJumbo>
-            <div className="flex flex-col items-center">
-              <img
-                src="https://res.cloudinary.com/smartpocket/image/upload/v1744844578/porfolio/Git-Icon-1788C_raiuq1.svg"
-                className="h-16 w-16"
-                alt="Git logo"
-              />
-              <p className="mt-3 text-sm md:text-base">Git</p>
-            </div>
-          </AnimatedJumbo>
+        <div className="grid w-full grid-cols-1 gap-8 md:grid-cols-3">
+          {COLUMNS.map((column) => (
+            <AnimatedJumbo key={column.id}>
+              <div className="flex flex-col gap-3 text-left">
+                <h2 className="text-lg font-semibold text-cyan-500 dark:text-cyan-300">
+                  <TranslationWrapper translationKey={column.titleKey} />
+                </h2>
+                <p className="text-sm text-slate-800 dark:text-gray-300 md:text-base">
+                  <TranslationWrapper translationKey={column.itemsKey} />
+                </p>
+              </div>
+            </AnimatedJumbo>
+          ))}
         </div>
+
+        <p className="mt-10 text-sm italic text-slate-500 dark:text-gray-400">
+          <TranslationWrapper translationKey="stack.depthNote" />
+        </p>
       </div>
     </section>
   );

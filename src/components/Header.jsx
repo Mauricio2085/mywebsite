@@ -1,8 +1,12 @@
 import React from "react";
-import { SettingsDropdown } from "./SettingsDropdown";
-import { MobileDropdown } from "./MobileDropdown";
 import ThemeHandlerDropdowns from "./ThemeHandlerDropdowns";
 import TranslationWrapper from "./TranslationWrapper";
+
+const CV_URL =
+  "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
+
+const navLinkClass =
+  "hover:text-shadow-light dark:hover:text-shadow ml-11 flex justify-end font-semibold italic hover:text-cyan-500 dark:hover:text-cyan-300";
 
 const Header = () => {
   return (
@@ -10,26 +14,35 @@ const Header = () => {
       <ThemeHandlerDropdowns mobile={"mobile"} />
       <nav>
         <ul className="hidden md:flex md:h-7 md:w-full md:items-center md:justify-end md:text-base">
-          <li
-            id="resume"
-            className="hover:text-shadow-light dark:hover:text-shadow ml-11 flex justify-end font-semibold italic hover:text-cyan-500 dark:hover:text-cyan-300"
-          >
-            <a
-              href="https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {<TranslationWrapper translationKey="header.resume" />}
+          <li id="resume" className={navLinkClass}>
+            <a href={CV_URL} target="_blank" rel="noopener noreferrer">
+              <TranslationWrapper translationKey="header.resume" />
             </a>
           </li>
-          <li className="hover:text-shadow-light dark:hover:text-shadow ml-11 flex justify-end font-semibold italic hover:text-cyan-500 dark:hover:text-cyan-300">
-            <a href="#portfolio">{<TranslationWrapper translationKey="header.portfolio" />}</a>
+          <li className={navLinkClass}>
+            <a href="#portfolio">
+              <TranslationWrapper translationKey="header.portfolio" />
+            </a>
           </li>
-          <li className="hover:text-shadow-light dark:hover:text-shadow ml-11 flex justify-end font-semibold italic hover:text-cyan-500 dark:hover:text-cyan-300">
-            <a href="#about">{<TranslationWrapper translationKey="header.about" />}</a>
+          <li className={navLinkClass}>
+            <a href="#outcomes">
+              <TranslationWrapper translationKey="header.outcomes" />
+            </a>
           </li>
-          <li className="hover:text-shadow-light dark:hover:text-shadow ml-11 flex justify-end font-semibold italic hover:text-cyan-500 dark:hover:text-cyan-300">
-            <a href="#stack">{<TranslationWrapper translationKey="header.stack" />}</a>
+          <li className={navLinkClass}>
+            <a href="#about">
+              <TranslationWrapper translationKey="header.about" />
+            </a>
+          </li>
+          <li className={navLinkClass}>
+            <a href="#stack">
+              <TranslationWrapper translationKey="header.stack" />
+            </a>
+          </li>
+          <li className={navLinkClass}>
+            <a href="#contact">
+              <TranslationWrapper translationKey="header.contact" />
+            </a>
           </li>
           <ThemeHandlerDropdowns />
         </ul>
