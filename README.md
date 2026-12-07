@@ -81,8 +81,8 @@ Operations platform (HR, purchasing, commercial, HSE) with **100% paperless** hi
 ```bash
 git clone https://github.com/Mauricio2085/mywebsite.git
 cd mywebsite
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 ---
