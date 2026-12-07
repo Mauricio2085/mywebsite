@@ -2,7 +2,17 @@ import React from "react";
 import TranslationWrapper from "./TranslationWrapper";
 import AnimatedJumbo from "./AnimatedJumbo";
 
-const METRIC_KEYS = ["cycleTime", "energy", "availability", "team", "fat", "years"];
+const CV_URL =
+  "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
+
+const METRIC_KEYS = [
+  "cycleTime",
+  "energy",
+  "availability",
+  "team",
+  "fat",
+  "years",
+];
 
 const Outcomes = () => {
   return (
@@ -18,23 +28,45 @@ const Outcomes = () => {
       <p className="mb-10 w-full text-sm font-normal text-slate-800 dark:text-gray-300 md:mb-12 md:text-xl">
         <TranslationWrapper translationKey="outcomes.description" />
       </p>
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3">
+
+      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 md:gap-10">
         {METRIC_KEYS.map((key) => (
           <AnimatedJumbo key={key}>
             <div className="flex flex-col gap-2 border-l-2 border-cyan-500 pl-4 dark:border-cyan-300">
-              <span className="text-2xl font-semibold text-cyan-500 dark:text-cyan-300 md:text-3xl">
-                <TranslationWrapper translationKey={`outcomes.metrics.${key}.value`} />
+              <span className="text-3xl font-bold tracking-tight text-cyan-600 dark:text-cyan-300 md:text-4xl">
+                <TranslationWrapper
+                  translationKey={`outcomes.metrics.${key}.value`}
+                />
               </span>
-              <span className="text-sm text-slate-800 dark:text-gray-300 md:text-base">
-                <TranslationWrapper translationKey={`outcomes.metrics.${key}.label`} />
+              <span className="text-sm leading-snug text-slate-700 dark:text-gray-300 md:text-base">
+                <TranslationWrapper
+                  translationKey={`outcomes.metrics.${key}.label`}
+                />
               </span>
             </div>
           </AnimatedJumbo>
         ))}
       </div>
-      <p className="mt-10 text-sm italic text-slate-500 dark:text-gray-400">
-        <TranslationWrapper translationKey="outcomes.footnote" />
-      </p>
+
+      <div className="mt-12 border-t border-slate-200 pt-8 dark:border-slate-700">
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-600 dark:text-cyan-300">
+          <TranslationWrapper translationKey="outcomes.protocolsLabel" />
+        </p>
+        <p className="mt-3 text-sm text-slate-700 dark:text-gray-300 md:text-base">
+          <TranslationWrapper translationKey="outcomes.protocols" />
+        </p>
+        <p className="mt-6 text-sm italic text-slate-500 dark:text-gray-400">
+          <TranslationWrapper translationKey="outcomes.footnote" />{" "}
+          <a
+            href={CV_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold not-italic text-cyan-600 underline-offset-2 hover:underline dark:text-cyan-300"
+          >
+            <TranslationWrapper translationKey="outcomes.cvLink" />
+          </a>
+        </p>
+      </div>
     </section>
   );
 };

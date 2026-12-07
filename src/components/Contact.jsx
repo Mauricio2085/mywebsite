@@ -1,6 +1,6 @@
 import React from "react";
 import { AiOutlineGithub, AiFillLinkedin } from "react-icons/ai";
-import { MdWhatsapp, MdEmail } from "react-icons/md";
+import { MdWhatsapp, MdEmail, MdLocationOn, MdPhone } from "react-icons/md";
 import TranslationWrapper from "./TranslationWrapper";
 import AnimatedJumbo from "./AnimatedJumbo";
 
@@ -13,6 +13,9 @@ const GITHUB = "https://github.com/Mauricio2085";
 const WHATSAPP = "https://wa.me/573106789371";
 const PHONE = "+57 310 678 9371";
 
+const channelLinkClass =
+  "group flex items-center gap-3 text-slate-800 transition-colors hover:text-cyan-600 dark:text-gray-300 dark:hover:text-cyan-300";
+
 const Contact = () => {
   return (
     <section
@@ -24,76 +27,111 @@ const Contact = () => {
           <TranslationWrapper translationKey="contact.title" />
         </h1>
       </AnimatedJumbo>
-      <p className="mb-4 text-sm font-semibold text-cyan-500 dark:text-cyan-300 md:text-base">
-        <TranslationWrapper translationKey="contact.availability" />
-      </p>
-      <p className="mb-8 text-sm text-slate-800 dark:text-gray-300 md:text-base">
-        <TranslationWrapper translationKey="contact.location" />
-      </p>
-      <ul className="flex flex-col gap-3 text-sm text-slate-800 dark:text-gray-300 md:text-base">
-        <li>
-          <span className="font-semibold text-cyan-500 dark:text-cyan-300">
-            <TranslationWrapper translationKey="contact.emailLabel" />
-            {": "}
+
+      <div className="mb-10 border-l-2 border-cyan-500 bg-cyan-500/5 px-5 py-5 dark:border-cyan-300 dark:bg-cyan-300/5">
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-600 dark:text-cyan-300">
+          <TranslationWrapper translationKey="contact.availabilityBadge" />
+        </p>
+        <p className="mt-2 text-base font-semibold text-slate-900 dark:text-white md:text-lg">
+          <TranslationWrapper translationKey="contact.availability" />
+        </p>
+        <p className="mt-3 flex items-start gap-2 text-sm text-slate-700 dark:text-gray-300 md:text-base">
+          <MdLocationOn
+            className="mt-0.5 shrink-0 text-cyan-600 dark:text-cyan-300"
+            size={18}
+            aria-hidden="true"
+          />
+          <span>
+            <span className="font-semibold text-cyan-600 dark:text-cyan-300">
+              <TranslationWrapper translationKey="contact.locationLabel" />
+              {": "}
+            </span>
+            <TranslationWrapper translationKey="contact.location" />
           </span>
-          <a className="underline-offset-2 hover:underline" href={`mailto:${EMAIL}`}>
-            {EMAIL}
-          </a>
-        </li>
+        </p>
+      </div>
+
+      <h2 className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-600 dark:text-cyan-300">
+        <TranslationWrapper translationKey="contact.channelsHeading" />
+      </h2>
+
+      <ul className="flex flex-col gap-4 text-sm md:text-base">
         <li>
-          <span className="font-semibold text-cyan-500 dark:text-cyan-300">
-            <TranslationWrapper translationKey="contact.phoneLabel" />
-            {": "}
-          </span>
-          <a className="underline-offset-2 hover:underline" href={`tel:${PHONE.replace(/\s/g, "")}`}>
-            {PHONE}
+          <a href={`mailto:${EMAIL}`} className={channelLinkClass}>
+            <MdEmail size={22} aria-hidden="true" />
+            <span>
+              <span className="font-semibold">
+                <TranslationWrapper translationKey="contact.emailLabel" />
+                {": "}
+              </span>
+              {EMAIL}
+            </span>
           </a>
         </li>
         <li>
           <a
-            className="font-semibold text-cyan-500 underline-offset-2 hover:underline dark:text-cyan-300"
-            href={CV_URL}
+            href={`tel:${PHONE.replace(/\s/g, "")}`}
+            className={channelLinkClass}
+          >
+            <MdPhone size={22} aria-hidden="true" />
+            <span>
+              <span className="font-semibold">
+                <TranslationWrapper translationKey="contact.phoneLabel" />
+                {": "}
+              </span>
+              {PHONE}
+            </span>
+          </a>
+        </li>
+        <li>
+          <a
+            href={LINKEDIN}
             target="_blank"
             rel="noopener noreferrer"
+            className={channelLinkClass}
           >
-            <TranslationWrapper translationKey="jumbo.ctaCv" />
+            <AiFillLinkedin size={22} aria-hidden="true" />
+            <span className="font-semibold">
+              <TranslationWrapper translationKey="contact.linkedinLabel" />
+            </span>
+          </a>
+        </li>
+        <li>
+          <a
+            href={GITHUB}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={channelLinkClass}
+          >
+            <AiOutlineGithub size={22} aria-hidden="true" />
+            <span className="font-semibold">
+              <TranslationWrapper translationKey="contact.githubLabel" />
+            </span>
+          </a>
+        </li>
+        <li>
+          <a
+            href={WHATSAPP}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={channelLinkClass}
+          >
+            <MdWhatsapp size={22} aria-hidden="true" />
+            <span className="font-semibold">
+              <TranslationWrapper translationKey="contact.whatsappLabel" />
+            </span>
           </a>
         </li>
       </ul>
-      <div className="mt-8 flex items-center gap-2">
+
+      <div className="mt-8">
         <a
-          href={LINKEDIN}
+          href={CV_URL}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="LinkedIn"
-          className="flex h-12 w-12 items-center justify-center text-slate-800 hover:text-cyan-500 dark:text-gray-300 dark:hover:text-cyan-300"
+          className="inline-flex items-center justify-center rounded-lg border border-cyan-500 bg-[#1b2129] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-cyan-500 hover:text-[#1b2129] dark:border-cyan-300 dark:hover:bg-cyan-300"
         >
-          <AiFillLinkedin size={32} />
-        </a>
-        <a
-          href={GITHUB}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="GitHub"
-          className="flex h-12 w-12 items-center justify-center text-slate-800 hover:text-cyan-500 dark:text-gray-300 dark:hover:text-cyan-300"
-        >
-          <AiOutlineGithub size={32} />
-        </a>
-        <a
-          href={WHATSAPP}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="WhatsApp"
-          className="flex h-12 w-12 items-center justify-center text-slate-800 hover:text-cyan-500 dark:text-gray-300 dark:hover:text-cyan-300"
-        >
-          <MdWhatsapp size={32} />
-        </a>
-        <a
-          href={`mailto:${EMAIL}`}
-          aria-label="Email"
-          className="flex h-12 w-12 items-center justify-center text-slate-800 hover:text-cyan-500 dark:text-gray-300 dark:hover:text-cyan-300"
-        >
-          <MdEmail size={32} />
+          <TranslationWrapper translationKey="jumbo.ctaCv" />
         </a>
       </div>
     </section>

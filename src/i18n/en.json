@@ -19,7 +19,16 @@
     "support": "Electronic engineer who connects the plant floor to IT systems — 15+ years on a 24/7 automotive line, now shipping multi-tenant industrial SaaS and a public OT/IT telemetry lab.",
     "ctaCv": "Download CV",
     "ctaProjects": "View proof projects",
-    "ctaContact": "Contact"
+    "ctaContact": "Contact",
+    "diagram": {
+      "ot": "Plant floor (OT)",
+      "otDetail": "PLC · Modbus · CC-Link",
+      "edge": "Edge / gateway",
+      "edgeDetail": "HTTPS · MQTT TLS",
+      "it": "IT systems",
+      "itDetail": "Timescale · SaaS · Grafana",
+      "caption": "Closing the OT→IT loop"
+    }
   },
   "portfolio": {
     "title": "Proof projects",
@@ -96,7 +105,10 @@
         "label": "Years on a 24/7 automotive line (2007–2022)"
       }
     },
-    "footnote": "Redacted topology and schematics available on request; see also the CV."
+    "protocolsLabel": "Networks & vendors",
+    "protocols": "CC-Link · EtherNet/IP · Modbus · Mitsubishi · Yaskawa · Panasonic · VFDs · TPM/RCM",
+    "footnote": "Redacted topology and schematics available on request; see also the CV.",
+    "cvLink": "Open CV for detail"
   },
   "about": {
     "title": "About",
@@ -124,11 +136,14 @@
   "contact": {
     "title": "Contact",
     "availability": "Open to remote roles; travel for commissioning OK.",
+    "availabilityBadge": "Available",
     "location": "Pereira, Risaralda, Colombia",
+    "locationLabel": "Based in",
     "emailLabel": "Email",
     "phoneLabel": "Phone",
     "linkedinLabel": "LinkedIn",
     "githubLabel": "GitHub",
-    "whatsappLabel": "WhatsApp"
+    "whatsappLabel": "WhatsApp",
+    "channelsHeading": "Reach me"
   }
 }
