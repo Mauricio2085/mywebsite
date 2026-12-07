@@ -78,7 +78,7 @@
   },
   "outcomes": {
     "title": "Plant outcomes — Suzuki",
-    "description": "Quantified results from 15+ years leading maintenance and automation on a 24/7 automotive line. Differentiator versus bootcamp-only IIoT portfolios.",
+    "description": "Measurable results from 15+ years leading maintenance and automation on a 24/7 automotive line — real plant experience, not lab demos alone.",
     "metrics": {
       "cycleTime": {
         "value": "−30%",
@@ -118,7 +118,7 @@
   },
   "stack": {
     "title": "Capability map",
-    "description": "Operational depth across OT, asset reliability, and industrial software — not a logo grid alone.",
+    "description": "What I use on the plant floor, in asset reliability, and in industrial software — with the depth that matters when hiring.",
     "ot": {
       "title": "OT / telemetry",
       "items": "Modbus TCP, MQTT (TLS/ACL), Node-RED, TimescaleDB, Grafana, Docker, signal quality (OPC UA status model), industrial networks (CC-Link, EtherNet/IP, Modbus), Mitsubishi/Unitronics, Yaskawa/Panasonic integration, VFDs, schematics, commissioning/retrofit"

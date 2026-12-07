@@ -78,7 +78,7 @@
   },
   "outcomes": {
     "title": "Resultados de planta — Suzuki",
-    "description": "Métricas cuantificadas de más de 15 años en mantenimiento y automatización en línea automotriz 24/7. Diferenciador frente a portafolios solo de bootcamp IIoT.",
+    "description": "Resultados medibles de más de 15 años liderando mantenimiento y automatización en una línea automotriz 24/7 — experiencia de planta real, no solo demos de laboratorio.",
     "metrics": {
       "cycleTime": {
         "value": "−30%",
@@ -118,7 +118,7 @@
   },
   "stack": {
     "title": "Mapa de capacidades",
-    "description": "Profundidad operativa en OT, confiabilidad de activos y software industrial — no solo una grilla de logos.",
+    "description": "Lo que uso en planta, en confiabilidad de activos y en software industrial — con el nivel de profundidad que importa al contratar.",
     "ot": {
       "title": "OT / telemetría",
       "items": "Modbus TCP, MQTT (TLS/ACL), Node-RED, TimescaleDB, Grafana, Docker, calidad de señal (modelo de estado OPC UA), redes industriales (CC-Link, EtherNet/IP, Modbus), Mitsubishi/Unitronics, integración Yaskawa/Panasonic, VFDs, esquemas, comisionamiento/retrofit"
