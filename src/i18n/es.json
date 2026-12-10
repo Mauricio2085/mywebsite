@@ -32,7 +32,7 @@
   },
   "portfolio": {
     "title": "Proyectos de evidencia",
-    "description": "Cuatro casos que demuestran el cierre del ciclo OT→IT: producto industrial en producción, laboratorio público de telemetría, resultados de planta y software de operaciones de alto riesgo.",
+    "description": "Tres casos que demuestran el cierre del ciclo OT→IT: producto industrial en producción, laboratorio público de telemetría y resultados de planta.",
     "projects": {
       "skills": "Stack / protocolos:",
       "githubButton": "Repo",
@@ -42,8 +42,19 @@
       "builtLabel": "Qué construí u operé",
       "stackLabel": "Stack / protocolos",
       "outcomeLabel": "Resultado o estado",
+      "flagship": "Principal",
+      "siteButton": "Sitio público",
+      "cvButton": "Detalle en el CV",
       "askill": {
         "title": "Askill — Plataforma industrial multi-tenant",
+        "role": "Fundador / arquitecto",
+        "modulesCaption": "Superficie del producto",
+        "modules": {
+          "tenancy": "Multi-tenant + RBAC",
+          "hse": "Permisos HSE / SST",
+          "cmms": "Activos y CMMS",
+          "iiot": "Ingesta IIoT edge"
+        },
         "problem": "Las plantas necesitan HSE/SST, CMMS e IIoT en un solo sistema con multi-tenancy, RBAC y trazabilidad — sin armar un stack a medida por cliente.",
         "built": "Fundador y arquitecto de un SaaS industrial (HSE/SST, activos/CMMS, IIoT) con entitlements por módulo, ingestión edge HTTPS y permisos con firma digital, PIN de kiosco y trazabilidad con hash.",
         "stack": "Next.js, TypeScript, Prisma/PostgreSQL, NextAuth, AWS Amplify, S3; ingestión edge/gateway hacia el módulo IIoT.",
@@ -52,6 +63,15 @@
       },
       "telemetry": {
         "title": "Laboratorio de telemetría OT/IT",
+        "role": "Autor del framework publicado",
+        "repoButton": "Repo de arquitectura",
+        "pipeline": {
+          "caption": "Arquitectura publicada",
+          "honesty": "Lab OPC UA previo con Prosys. La ruta de ingestión publicada es Modbus TCP.",
+          "otNet": "ot-net",
+          "itNet": "it-net",
+          "mqttDetail": "TLS · ACL"
+        },
         "problem": "Falta un marco público, reproducible, que muestre el puente real entre redes OT e IT para salud de motores críticos — no solo demos web.",
         "built": "Autor del framework publicado: pipeline Modbus TCP → Node-RED → Mosquitto (TLS, ACL) → TimescaleDB → Grafana, con vocabulario de calidad OPC UA y separación Docker ot-net / it-net.",
         "stack": "Modbus TCP (ruta publicada), MQTT TLS/ACL, Node-RED, TimescaleDB, Grafana, Docker; lab OPC UA previo con Prosys.",
@@ -60,6 +80,13 @@
       },
       "suzuki": {
         "title": "Suzuki — Resultados de planta (2007–2022)",
+        "role": "Jefe de Mantenimiento y Automatización · 2007–2022",
+        "tagsLabel": "Redes y fabricantes",
+        "metrics": {
+          "cycle": { "value": "−30%", "label": "Tiempo de ciclo" },
+          "energy": { "value": ">20%", "label": "Energía certificada" },
+          "availability": { "value": "+15%", "label": "Disponibilidad" }
+        },
         "problem": "Línea automotriz 24/7 que exigía menor ciclo, mayor disponibilidad energética y liderazgo técnico en celdas de soldadura y redes industriales.",
         "built": "Jefe de Mantenimiento y Automatización (antes supervisor/técnico): celdas Yaskawa + Panasonic sobre PLCs Mitsubishi / CC-Link; integración Ethernet/IP, Modbus, CC-Link; +15 VFDs; liderazgo de 20+ técnicos; FAT JP/ES/BR/MX.",
         "stack": "Mitsubishi / CC-Link, Ethernet/IP, Modbus, Yaskawa, Panasonic, VFDs, TPM/RCM, esquemas y comisionamiento.",
@@ -68,6 +95,10 @@
       },
       "zetinox": {
         "title": "Zetinox — Plataforma de operaciones y permisos de alto riesgo",
+        "role": "Plataforma de operaciones en producción",
+        "imageAlt": "Consola de permisos de alto riesgo: permisos pendientes, contratistas y acciones de cierre",
+        "imageCaption": "Producto de permisos en la plataforma de operaciones — no el sitio corporativo WordPress.",
+        "demoButton": "Demo de permisos",
         "problem": "Operaciones industriales dependían de permisos de alto riesgo en papel, con fricción, errores y poca trazabilidad entre RR.HH., compras, comercial y HSE.",
         "built": "Plataforma de operaciones (RR.HH., compras, comercial, HSE) con permisos de alto riesgo 100% digitales: roles, firmas, estados y flujo paperless en producción.",
         "stack": "React, Node.js, TypeScript, Express, PostgreSQL. (El sitio corporativo WordPress de Zetinox es entrega aparte, no esta evidencia.)",
