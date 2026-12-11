@@ -149,20 +149,87 @@
   },
   "stack": {
     "title": "Capability map",
-    "description": "What I use on the plant floor, in asset reliability, and in industrial software — with the depth that matters when hiring.",
+    "description": "What I use on the plant floor, in asset reliability, and in industrial software — grouped by where that work actually lives.",
+    "depth": {
+      "production": "Production",
+      "lab": "Lab",
+      "progress": "In progress"
+    },
     "ot": {
       "title": "OT / telemetry",
-      "items": "Modbus TCP, MQTT (TLS/ACL), Node-RED, TimescaleDB, Grafana, Docker, signal quality (OPC UA status model), industrial networks (CC-Link, EtherNet/IP, Modbus), Mitsubishi/Unitronics, Yaskawa/Panasonic integration, VFDs, schematics, commissioning/retrofit"
+      "groups": [
+        {
+          "depth": "production",
+          "items": [
+            "Modbus TCP",
+            "Industrial networks (CC-Link, EtherNet/IP, Modbus)",
+            "Mitsubishi / Unitronics",
+            "Yaskawa / Panasonic integration",
+            "VFDs",
+            "Schematics",
+            "Commissioning / retrofit"
+          ]
+        },
+        {
+          "depth": "lab",
+          "items": [
+            "MQTT (TLS/ACL)",
+            "Node-RED",
+            "TimescaleDB",
+            "Grafana",
+            "Docker (ot-net / it-net)",
+            "Signal quality (OPC UA status model)"
+          ]
+        },
+        {
+          "depth": "progress",
+          "items": ["CODESYS"]
+        }
+      ]
     },
     "reliability": {
       "title": "Asset reliability",
-      "items": "TPM, RCM, criticality, RCA, OEE, availability, cycle time, training/standards"
+      "groups": [
+        {
+          "depth": "production",
+          "items": [
+            "TPM",
+            "RCM",
+            "Criticality",
+            "RCA",
+            "OEE",
+            "Availability",
+            "Cycle time",
+            "Training / standards"
+          ]
+        }
+      ]
     },
     "software": {
       "title": "Software & cloud",
-      "items": "TypeScript, React, Next.js, Node, Express, PostgreSQL, Prisma, NextAuth, Vitest/Playwright, AWS Amplify/S3, Vercel/Render/Neon for demos"
+      "groups": [
+        {
+          "depth": "production",
+          "items": [
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Node",
+            "Express",
+            "PostgreSQL",
+            "Prisma",
+            "NextAuth",
+            "Vitest / Playwright",
+            "AWS Amplify / S3"
+          ]
+        },
+        {
+          "depth": "lab",
+          "items": ["Vercel / Render / Neon for demos"]
+        }
+      ]
     },
-    "depthNote": "Depth: production · lab · in progress: CODESYS"
+    "depthNote": "Production is plant work or shipped software. Lab is the public telemetry stack and demo hosts. CODESYS is in progress."
   },
   "contact": {
     "title": "Contact",
