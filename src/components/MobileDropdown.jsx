@@ -10,7 +10,7 @@ const CV_URL =
   "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
 
 const menuItemClass =
-  "hover:text-shadow flex w-full items-center gap-4 border-b border-b-cyan-300 px-4 py-2 text-sm font-semibold italic hover:text-cyan-300";
+  "hover:text-shadow flex w-full items-center gap-4 border-b border-b-cyan-300 px-4 py-2 text-sm font-medium tracking-wide hover:text-cyan-300";
 
 const MobileDropdown = ({ setIsDarkMode, isDarkMode }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -43,7 +43,7 @@ const MobileDropdown = ({ setIsDarkMode, isDarkMode }) => {
             }
           }, 100);
         }}
-        className="hover:text-shadow-light dark:hover:text-shadow flex items-center justify-end font-semibold italic hover:text-cyan-500 focus:text-cyan-500 focus:outline-none dark:hover:text-cyan-300 dark:focus:text-cyan-300"
+        className="hover:text-shadow-light dark:hover:text-shadow flex items-center justify-end font-medium tracking-wide hover:text-cyan-600 focus:text-cyan-600 focus:outline-none dark:hover:text-cyan-300 dark:focus:text-cyan-300"
       >
         <AiOutlineMenu size={48} />
       </button>
@@ -88,7 +88,7 @@ const MobileDropdown = ({ setIsDarkMode, isDarkMode }) => {
                     <TranslationWrapper translationKey="header.contact" />
                   </a>
                 </div>
-                <li className="hover:text-shadow flex w-full items-center gap-4 px-4 py-2 text-sm italic hover:text-cyan-300">
+                <li className="hover:text-shadow flex w-full items-center gap-4 px-4 py-2 text-sm font-medium tracking-wide hover:text-cyan-300">
                   <SettingsDropdown
                     setIsDarkMode={setIsDarkMode}
                     IsDarkMode={isDarkMode}

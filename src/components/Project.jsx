@@ -101,7 +101,7 @@ const TelemetryPipeline = () => (
         </li>
       ))}
     </ol>
-    <p className="mt-4 text-sm italic text-slate-600 dark:text-gray-400">
+    <p className="mt-4 text-sm text-slate-600 dark:text-gray-400">
       <TranslationWrapper translationKey="portfolio.projects.telemetry.pipeline.honesty" />
     </p>
   </div>
@@ -112,7 +112,7 @@ const SuzukiMetrics = () => (
     <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
       {SUZUKI_METRICS.map((metric) => (
         <div key={metric} className="border-l-2 border-cyan-500 pl-3 dark:border-cyan-300">
-          <p className="text-2xl font-bold tracking-tight text-cyan-600 dark:text-cyan-300 md:text-3xl">
+          <p className="font-display text-2xl font-bold tracking-tight text-cyan-700 dark:text-cyan-300 md:text-3xl">
             <TranslationWrapper
               translationKey={`portfolio.projects.suzuki.metrics.${metric}.value`}
             />
@@ -179,7 +179,7 @@ const Project = ({
   const Visual = VISUALS[visual];
 
   return (
-    <article className="group mb-8 w-full rounded-2xl border border-slate-200 bg-white/50 p-5 transition duration-500 hover:-translate-y-0.5 hover:border-cyan-500/70 dark:border-slate-700 dark:bg-slate-900/30 dark:hover:border-cyan-300/60 md:p-7">
+    <article className="group mb-8 w-full rounded-2xl border border-slate-200 bg-white/60 p-5 transition duration-500 hover:-translate-y-1 hover:border-cyan-600/70 hover:shadow-[0_18px_40px_-28px_rgba(8,145,178,0.65)] dark:border-slate-700 dark:bg-slate-900/30 dark:hover:border-cyan-300/60 md:p-7">
       <header className="mb-5 flex flex-col gap-2">
         <div className="flex items-center justify-between gap-3">
           <span className="font-mono text-xs text-cyan-600/80 dark:text-cyan-300/80">{index}</span>
@@ -192,7 +192,7 @@ const Project = ({
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cyan-600 dark:text-cyan-300">
           <TranslationWrapper translationKey={`${base}.role`} />
         </p>
-        <h2 className="text-xl font-semibold text-slate-900 dark:text-white md:text-2xl">
+        <h2 className="font-display text-xl font-semibold tracking-tight text-slate-900 dark:text-white md:text-2xl">
           <TranslationWrapper translationKey={`${base}.title`} />
         </h2>
       </header>

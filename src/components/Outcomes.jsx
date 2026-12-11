@@ -21,7 +21,7 @@ const Outcomes = () => {
       className="mx-auto mb-20 flex w-full flex-col px-5 md:max-w-2xl md:px-0 xl:max-w-4xl"
     >
       <AnimatedJumbo>
-        <h1 className="text-shadow-light dark:text-shadow mb-8 mt-4 text-center text-3xl font-semibold italic text-slate-800 dark:text-white md:text-left md:text-[40px]">
+        <h1 className="font-display text-shadow-light dark:text-shadow mb-8 mt-4 text-center text-3xl font-semibold tracking-tight text-slate-900 dark:text-white md:text-left md:text-[40px]">
           <TranslationWrapper translationKey="outcomes.title" />
         </h1>
       </AnimatedJumbo>
@@ -33,7 +33,7 @@ const Outcomes = () => {
         {METRIC_KEYS.map((key) => (
           <AnimatedJumbo key={key}>
             <div className="flex flex-col gap-2 border-l-2 border-cyan-500 pl-4 dark:border-cyan-300">
-              <span className="text-3xl font-bold tracking-tight text-cyan-600 dark:text-cyan-300 md:text-4xl">
+              <span className="font-display text-3xl font-bold tracking-tight text-cyan-700 dark:text-cyan-300 md:text-4xl">
                 <TranslationWrapper
                   translationKey={`outcomes.metrics.${key}.value`}
                 />
@@ -55,13 +55,13 @@ const Outcomes = () => {
         <p className="mt-3 text-sm text-slate-700 dark:text-gray-300 md:text-base">
           <TranslationWrapper translationKey="outcomes.protocols" />
         </p>
-        <p className="mt-6 text-sm italic text-slate-500 dark:text-gray-400">
+        <p className="mt-6 text-sm text-slate-500 dark:text-gray-400">
           <TranslationWrapper translationKey="outcomes.footnote" />{" "}
           <a
             href={CV_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold not-italic text-cyan-600 underline-offset-2 hover:underline dark:text-cyan-300"
+            className="font-semibold text-cyan-700 underline-offset-2 hover:underline dark:text-cyan-300"
           >
             <TranslationWrapper translationKey="outcomes.cvLink" />
           </a>

@@ -9,16 +9,9 @@ module.exports = {
         "second-dark": "#1b2129",
       },
       fontFamily: {
-        inter: ["var(--font-inter)", "sans-serif"],
-      },
-      keyframes: {
-        "gradient-border": {
-          "0%, 100%": { backgroundPosition: "0% 50%" },
-          "50%": { backgroundPosition: "100% 50%" },
-        },
-      },
-      animation: {
-        "gradient-flow": "gradient-border 3s linear infinite",
+        sans: ["var(--font-body)", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "ui-sans-serif", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
     },
   },

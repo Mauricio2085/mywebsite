@@ -6,7 +6,7 @@ const CV_URL =
   "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
 
 const navLinkClass =
-  "hover:text-shadow-light dark:hover:text-shadow ml-11 flex justify-end font-semibold italic hover:text-cyan-500 dark:hover:text-cyan-300";
+  "hover:text-shadow-light dark:hover:text-shadow ml-8 flex justify-end text-sm font-medium tracking-wide hover:text-cyan-600 dark:hover:text-cyan-300 xl:ml-11";
 
 const Header = () => {
   return (

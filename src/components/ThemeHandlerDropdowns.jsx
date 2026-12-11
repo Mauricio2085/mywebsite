@@ -14,7 +14,7 @@ export default function ThemeHandlerDropdowns({ mobile }) {
           <MobileDropdown setIsDarkMode={setIsDarkMode} IsDarkMode={isDarkMode} />
         </div>
       ) : (
-        <li className="ml-11 flex justify-end">
+        <li className="ml-8 flex justify-end xl:ml-11">
           <SettingsDropdown setIsDarkMode={setIsDarkMode} IsDarkMode={isDarkMode} type="desktop" />
         </li>
       )}

@@ -23,7 +23,7 @@ const Contact = () => {
       className="mx-auto mb-10 flex w-full flex-col px-5 md:max-w-2xl md:px-0 xl:max-w-4xl"
     >
       <AnimatedJumbo>
-        <h1 className="text-shadow-light dark:text-shadow mb-8 mt-4 text-center text-3xl font-semibold italic text-slate-800 dark:text-white md:text-left md:text-[40px]">
+        <h1 className="font-display text-shadow-light dark:text-shadow mb-8 mt-4 text-center text-3xl font-semibold tracking-tight text-slate-900 dark:text-white md:text-left md:text-[40px]">
           <TranslationWrapper translationKey="contact.title" />
         </h1>
       </AnimatedJumbo>
