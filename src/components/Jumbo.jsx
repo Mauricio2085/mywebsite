@@ -1,9 +1,10 @@
 "use client";
 
+import { useTranslation } from "react-i18next";
 import TranslationWrapper from "./TranslationWrapper";
 import AnimatedJumbo from "./AnimatedJumbo";
 
-const CV_URL = "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
+const CV_URL = "/Jose-Mauricio-Ocampo-CV.pdf";
 
 const ctaPrimary =
   "inline-flex items-center justify-center rounded-lg border border-cyan-500 bg-[#1b2129] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-300 hover:bg-cyan-500 hover:text-[#1b2129] dark:border-cyan-300 dark:hover:bg-cyan-300";
@@ -12,6 +13,7 @@ const ctaSecondary =
   "inline-flex items-center justify-center rounded-lg border border-cyan-500 px-5 py-2.5 text-sm font-semibold text-cyan-600 transition-colors duration-300 hover:bg-cyan-500 hover:text-[#1b2129] dark:border-cyan-300 dark:text-cyan-300 dark:hover:bg-cyan-300 dark:hover:text-[#1b2129]";
 
 const OtItDiagram = () => {
+  const { t } = useTranslation();
   const nodes = [
     {
       titleKey: "jumbo.diagram.ot",
@@ -31,7 +33,7 @@ const OtItDiagram = () => {
     <div
       className="w-full border-t border-cyan-500/30 pt-8 dark:border-cyan-300/20"
       role="img"
-      aria-label="OT to IT convergence pipeline"
+      aria-label={t("jumbo.diagram.aria")}
     >
       <p className="mb-6 text-center text-xs font-semibold uppercase tracking-[0.2em] text-cyan-600 dark:text-cyan-300 md:text-left">
         <TranslationWrapper translationKey="jumbo.diagram.caption" />

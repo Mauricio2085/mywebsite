@@ -1,8 +1,12 @@
-import React from "react";
+"use client";
+
+import { useTranslation } from "react-i18next";
 import TranslationWrapper from "./TranslationWrapper";
 import AnimatedJumbo from "./AnimatedJumbo";
 
 const About = () => {
+  const { t } = useTranslation();
+
   return (
     <AnimatedJumbo>
       <section
@@ -31,7 +35,7 @@ const About = () => {
               <img
                 className="max-h-[250px] max-w-[250px] rounded-xl object-cover p-1"
                 src="https://res.cloudinary.com/smartpocket/image/upload/v1744844774/porfolio/IMG_2751_nttih5.jpg"
-                alt="José Mauricio Ocampo — OT/IT Convergence Engineer"
+                alt={t("about.portraitAlt")}
               />
             </div>
           </picture>

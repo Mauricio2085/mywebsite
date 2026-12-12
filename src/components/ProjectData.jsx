@@ -1,6 +1,6 @@
 import { Project } from "./Project";
 
-const CV_URL = "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
+const CV_URL = "/Jose-Mauricio-Ocampo-CV.pdf";
 
 const PERMITS_SHOT =
   "https://res.cloudinary.com/smartpocket/image/upload/v1760549040/porfolio/dashboard_tqfyoa.png";

@@ -56,11 +56,14 @@ const AskillModules = () => (
   </div>
 );
 
-const TelemetryPipeline = () => (
+const TelemetryPipeline = () => {
+  const { t } = useTranslation();
+
+  return (
   <div
     className="rounded-xl border border-cyan-500/30 bg-slate-950/[0.03] p-4 dark:border-cyan-300/25 dark:bg-slate-950/40"
     role="img"
-    aria-label="Modbus TCP to Grafana pipeline"
+    aria-label={t("portfolio.projects.telemetry.pipeline.aria")}
   >
     <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-600 dark:text-cyan-300">
       <TranslationWrapper translationKey="portfolio.projects.telemetry.pipeline.caption" />
@@ -105,7 +108,8 @@ const TelemetryPipeline = () => (
       <TranslationWrapper translationKey="portfolio.projects.telemetry.pipeline.honesty" />
     </p>
   </div>
-);
+  );
+};
 
 const SuzukiMetrics = () => (
   <div>
@@ -150,7 +154,7 @@ const PermitShot = ({ src, altKey, captionKey }) => {
         src={src}
         alt={t(altKey)}
         loading="lazy"
-        className="max-h-72 w-full rounded-xl border border-cyan-500/40 object-cover object-top dark:border-cyan-300/40"
+        className="w-full rounded-xl border border-cyan-500/40 dark:border-cyan-300/40"
       />
       <figcaption className="mt-2 text-xs text-slate-500 dark:text-gray-400">
         <TranslationWrapper translationKey={captionKey} />

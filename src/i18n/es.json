@@ -27,7 +27,8 @@
       "edgeDetail": "HTTPS · MQTT TLS",
       "it": "Sistemas IT",
       "itDetail": "Timescale · SaaS · Grafana",
-      "caption": "Cerrando el ciclo OT→IT"
+      "caption": "Cerrando el ciclo OT→IT",
+      "aria": "Secuencia del piso de planta a los sistemas IT"
     }
   },
   "portfolio": {
@@ -56,10 +57,10 @@
           "iiot": "Ingesta IIoT edge"
         },
         "problem": "Las plantas necesitan HSE/SST, CMMS e IIoT en un solo sistema con multi-tenancy, RBAC y trazabilidad — sin armar un stack a medida por cliente.",
-        "built": "Fundador y arquitecto de un SaaS industrial (HSE/SST, activos/CMMS, IIoT) con entitlements por módulo, ingestión edge HTTPS y permisos con firma digital, PIN de kiosco y trazabilidad con hash.",
+        "built": "Fundador y arquitecto de un SaaS industrial (HSE/SST, activos/CMMS, IIoT) con módulos habilitados por cliente, ingesta edge por HTTPS y permisos con firma digital, PIN de kiosco y trazabilidad con hash.",
         "stack": "Next.js, TypeScript, Prisma/PostgreSQL, NextAuth, AWS Amplify, S3; ingestión edge/gateway hacia el módulo IIoT.",
-        "outcome": "Producto en producción con sitio público. Evidencia de producto propio — no un sitio de ventas Askill.",
-        "description": "Fundador y arquitecto de SaaS industrial multi-tenant (HSE/SST, CMMS, IIoT): entitlements, RBAC, ingestión edge HTTPS y permisos con firma digital y trazabilidad. Evidencia de producto enviado a producción."
+        "outcome": "En producción para varios clientes: HSE/SST, CMMS e IIoT en una sola plataforma. El sitio público es el producto; esta ficha es el registro de ingeniería.",
+        "description": "Fundador y arquitecto de SaaS industrial multi-tenant (HSE/SST, CMMS, IIoT): módulos habilitados por cliente, RBAC, ingesta edge por HTTPS y permisos con firma digital y trazabilidad. Producto en producción."
       },
       "telemetry": {
         "title": "Laboratorio de telemetría OT/IT",
@@ -67,13 +68,14 @@
         "repoButton": "Repo de arquitectura",
         "pipeline": {
           "caption": "Arquitectura publicada",
-          "honesty": "Lab OPC UA previo con Prosys. La ruta de ingestión publicada es Modbus TCP.",
+          "aria": "Ruta publicada: Modbus TCP hasta Grafana",
+          "honesty": "Lab OPC UA previo con Prosys. La ruta de ingesta publicada es Modbus TCP.",
           "otNet": "ot-net",
           "itNet": "it-net",
           "mqttDetail": "TLS · ACL"
         },
         "problem": "Falta un marco público, reproducible, que muestre el puente real entre redes OT e IT para salud de motores críticos — no solo demos web.",
-        "built": "Autor del framework publicado: pipeline Modbus TCP → Node-RED → Mosquitto (TLS, ACL) → TimescaleDB → Grafana, con vocabulario de calidad OPC UA y separación Docker ot-net / it-net.",
+        "built": "Autor del framework publicado: Modbus TCP → Node-RED → Mosquitto (TLS, ACL) → TimescaleDB → Grafana, con vocabulario de calidad OPC UA y separación Docker ot-net / it-net.",
         "stack": "Modbus TCP (ruta publicada), MQTT TLS/ACL, Node-RED, TimescaleDB, Grafana, Docker; lab OPC UA previo con Prosys.",
         "outcome": "Repositorio público y arquitectura documentada — la prueba de que no soy solo un desarrollador web.",
         "description": "Framework público de telemetría para salud de motores críticos: Modbus TCP → Node-RED → Mosquitto (TLS/ACL) → TimescaleDB → Grafana, con vocabulario de calidad OPC UA y redes Docker OT/IT separadas."
@@ -87,11 +89,11 @@
           "energy": { "value": ">20%", "label": "Energía certificada" },
           "availability": { "value": "+15%", "label": "Disponibilidad" }
         },
-        "problem": "Línea automotriz 24/7 que exigía menor ciclo, mayor disponibilidad energética y liderazgo técnico en celdas de soldadura y redes industriales.",
-        "built": "Jefe de Mantenimiento y Automatización (antes supervisor/técnico): celdas Yaskawa + Panasonic sobre PLCs Mitsubishi / CC-Link; integración Ethernet/IP, Modbus, CC-Link; +15 VFDs; liderazgo de 20+ técnicos; FAT JP/ES/BR/MX.",
+        "problem": "Línea automotriz 24/7 que exigía menor tiempo de ciclo, mejor energía y mayor disponibilidad, y liderazgo técnico en celdas de soldadura y redes industriales.",
+        "built": "Jefe de Mantenimiento y Automatización (antes supervisor/técnico): celdas Yaskawa + Panasonic sobre PLCs Mitsubishi / CC-Link; integración Ethernet/IP, Modbus, CC-Link; más de 15 VFDs; liderazgo de 20+ técnicos; FAT JP/ES/BR/MX.",
         "stack": "Mitsubishi / CC-Link, Ethernet/IP, Modbus, Yaskawa, Panasonic, VFDs, TPM/RCM, esquemas y comisionamiento.",
         "outcome": "−30% tiempo de ciclo; >20% ahorro energético certificado; +15% disponibilidad. Sin repo público — detalle bajo solicitud / en el CV.",
-        "description": "Jefe de Mantenimiento y Automatización: celdas de soldadura Yaskawa/Panasonic en Mitsubishi/CC-Link (−30% ciclo); Ethernet/IP, Modbus, CC-Link; +15 VFDs (>20% energía); TPM/RCM (+15% disponibilidad); 20+ técnicos; FAT JP/ES/BR/MX."
+        "description": "Jefe de Mantenimiento y Automatización: celdas de soldadura Yaskawa/Panasonic en Mitsubishi/CC-Link (−30% ciclo); Ethernet/IP, Modbus, CC-Link; más de 15 VFDs (>20% energía); TPM/RCM (+15% disponibilidad); 20+ técnicos; FAT JP/ES/BR/MX."
       },
       "zetinox": {
         "title": "Zetinox — Plataforma de operaciones y permisos de alto riesgo",
@@ -100,10 +102,10 @@
         "imageCaption": "Producto de permisos en la plataforma de operaciones — no el sitio corporativo WordPress.",
         "demoButton": "Demo de permisos",
         "problem": "Operaciones industriales dependían de permisos de alto riesgo en papel, con fricción, errores y poca trazabilidad entre RR.HH., compras, comercial y HSE.",
-        "built": "Plataforma de operaciones (RR.HH., compras, comercial, HSE) con permisos de alto riesgo 100% digitales: roles, firmas, estados y flujo paperless en producción.",
+        "built": "Plataforma de operaciones (RR.HH., compras, comercial, HSE) con permisos de alto riesgo 100% digitales: roles, firmas, estados y flujo sin papel en producción.",
         "stack": "React, Node.js, TypeScript, Express, PostgreSQL. (El sitio corporativo WordPress de Zetinox es entrega aparte, no esta evidencia.)",
-        "outcome": "Permisos de alto riesgo paperless en producción; demo pública del flujo de permisos disponible.",
-        "description": "Plataforma de operaciones (RR.HH., compras, comercial, HSE) con permisos de alto riesgo 100% paperless. Stack: React, Node.js, TypeScript, Express, PostgreSQL — distinta del sitio corporativo WordPress."
+        "outcome": "Permisos de alto riesgo sin papel en producción; demo pública del flujo de permisos disponible.",
+        "description": "Plataforma de operaciones (RR.HH., compras, comercial, HSE) con permisos de alto riesgo 100% sin papel. Stack: React, Node.js, TypeScript, Express, PostgreSQL — distinta del sitio corporativo WordPress."
       }
     }
   },
@@ -138,13 +140,14 @@
     },
     "protocolsLabel": "Redes y fabricantes",
     "protocols": "CC-Link · EtherNet/IP · Modbus · Mitsubishi · Yaskawa · Panasonic · VFDs · TPM/RCM",
-    "footnote": "Topología y esquemas redactados disponibles bajo solicitud; ver también el CV.",
+    "footnote": "Topología y esquemas sin datos confidenciales, disponibles bajo solicitud; ver también el CV.",
     "cvLink": "Abrir CV para el detalle"
   },
   "about": {
+    "portraitAlt": "José Mauricio Ocampo, ingeniero de convergencia OT/IT",
     "title": "Sobre mí",
     "p1": "Ingeniero electrónico con más de 15 años cerrando el ciclo entre el piso de planta y los sistemas IT. En Suzuki lideré mantenimiento y automatización en una línea automotriz 24/7: redes industriales, celdas robotizadas, VFDs y confiabilidad de activos bajo presión de producción.",
-    "p2": "Esa misma disciplina — disponibilidad, trazabilidad, soluciones que no pueden fallar en planta — la llevé al software. Fundé Askill como evidencia de ownership de producto: SaaS industrial multi-tenant (HSE/SST, CMMS, IIoT) en producción, no solo demos de portafolio.",
+    "p2": "Esa misma disciplina — disponibilidad, trazabilidad, soluciones que no pueden fallar en planta — la llevé al software. Fundé Askill como prueba de dirección de producto: SaaS industrial multi-tenant (HSE/SST, CMMS, IIoT) en producción, no solo demos de portafolio.",
     "p3": "Hoy busco roles de convergencia OT/IT, IIoT, digitalización industrial y conectividad — remoto viable; viaje para comisionamiento disponible. Hablo el idioma de PLC, protocolos y también de TypeScript, PostgreSQL y despliegue en la nube."
   },
   "stack": {
@@ -229,11 +232,11 @@
         }
       ]
     },
-    "depthNote": "Producción es trabajo de planta o software enviado. Laboratorio es el stack público de telemetría y los hosts de demos. CODESYS está en progreso."
+    "depthNote": "Producción es trabajo de planta o software en producción. Laboratorio es el stack público de telemetría y los hosts de demos. CODESYS está en progreso."
   },
   "contact": {
     "title": "Contacto",
-    "availability": "Disponible para roles remotos; viaje para comisionamiento OK.",
+    "availability": "Disponible para roles remotos; puedo viajar para comisionamiento.",
     "availabilityBadge": "Disponible",
     "location": "Pereira, Risaralda, Colombia",
     "locationLabel": "Ubicación",

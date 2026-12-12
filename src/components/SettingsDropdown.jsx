@@ -69,7 +69,8 @@ const SettingsDropdown = ({ setIsDarkMode, isDarkMode, onClose, type }) => {
                 <img
                   className="w-4"
                   src="https://res.cloudinary.com/smartpocket/image/upload/v1744947836/porfolio/translate-dark_s5x05s.svg"
-                  alt="Translate logo"
+                  alt=""
+                  aria-hidden="true"
                 />
                 <button
                   onClick={() => {
@@ -87,7 +88,8 @@ const SettingsDropdown = ({ setIsDarkMode, isDarkMode, onClose, type }) => {
                 <img
                   className="w-4"
                   src="https://res.cloudinary.com/smartpocket/image/upload/v1744946076/porfolio/light-mode-dark_b2rojl.svg"
-                  alt="Translate logo"
+                  alt=""
+                  aria-hidden="true"
                 />
                 <button
                   onClick={() => {
@@ -105,7 +107,8 @@ const SettingsDropdown = ({ setIsDarkMode, isDarkMode, onClose, type }) => {
                 <img
                   className="w-4"
                   src="https://res.cloudinary.com/smartpocket/image/upload/v1744947729/porfolio/dark-mode-dark_nnbuzn.svg"
-                  alt="Translate logo"
+                  alt=""
+                  aria-hidden="true"
                 />
                 <button
                   onClick={() => {

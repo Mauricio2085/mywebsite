@@ -27,7 +27,8 @@
       "edgeDetail": "HTTPS · MQTT TLS",
       "it": "IT systems",
       "itDetail": "Timescale · SaaS · Grafana",
-      "caption": "Closing the OT→IT loop"
+      "caption": "Closing the OT→IT loop",
+      "aria": "Pipeline from the plant floor to IT systems"
     }
   },
   "portfolio": {
@@ -58,7 +59,7 @@
         "problem": "Plants need HSE/SST, CMMS, and IIoT in one system with multi-tenancy, RBAC, and auditability — without a custom stack per customer.",
         "built": "Founder and architect of industrial SaaS (HSE/SST, asset/CMMS, IIoT) with module entitlements, HTTPS edge ingest, and permits with digital signatures, kiosk PIN, and hash-backed traceability.",
         "stack": "Next.js, TypeScript, Prisma/PostgreSQL, NextAuth, AWS Amplify, S3; HTTPS edge/gateway ingest into the IIoT module.",
-        "outcome": "Shipped product with a public site. Framed as personal product evidence — not an Askill sales page.",
+        "outcome": "In production for multiple tenants: HSE/SST, CMMS, and IIoT on one platform. The public site is the product; this card is the engineering record.",
         "description": "Founder and architect of multi-tenant industrial SaaS (HSE/SST, CMMS, IIoT): entitlements, RBAC, HTTPS edge ingest, and digital-signature permits with hash-backed traceability. Shipped product evidence."
       },
       "telemetry": {
@@ -67,6 +68,7 @@
         "repoButton": "Architecture repo",
         "pipeline": {
           "caption": "Published architecture",
+          "aria": "Published path: Modbus TCP to Grafana",
           "honesty": "Earlier Prosys OPC UA lab. The published ingest path is Modbus TCP.",
           "otNet": "ot-net",
           "itNet": "it-net",
@@ -138,13 +140,14 @@
     },
     "protocolsLabel": "Networks & vendors",
     "protocols": "CC-Link · EtherNet/IP · Modbus · Mitsubishi · Yaskawa · Panasonic · VFDs · TPM/RCM",
-    "footnote": "Redacted topology and schematics available on request; see also the CV.",
+    "footnote": "Topology and schematics with sensitive data removed are available on request; see also the CV.",
     "cvLink": "Open CV for detail"
   },
   "about": {
+    "portraitAlt": "José Mauricio Ocampo, OT/IT convergence engineer",
     "title": "About",
     "p1": "Electronic engineer with 15+ years closing the loop between the plant floor and IT systems. At Suzuki I led maintenance and automation on a 24/7 automotive line: industrial networks, robotic cells, VFDs, and asset reliability under production pressure.",
-    "p2": "That same discipline — availability, traceability, solutions that cannot fail on the floor — carried into software. I founded Askill as product-ownership proof: multi-tenant industrial SaaS (HSE/SST, CMMS, IIoT) in production, not portfolio demos alone.",
+    "p2": "That same discipline — availability, traceability, solutions that cannot fail on the floor — carried into software. I founded Askill and took it from architecture to production: multi-tenant industrial SaaS (HSE/SST, CMMS, IIoT), not portfolio demos alone.",
     "p3": "I am targeting OT/IT convergence, IIoT, industrial digitalization, and connectivity roles — remote OK; travel for commissioning OK. I speak PLC and protocol language as fluently as TypeScript, PostgreSQL, and cloud deploy."
   },
   "stack": {

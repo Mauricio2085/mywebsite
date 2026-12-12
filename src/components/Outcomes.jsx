@@ -2,8 +2,7 @@ import React from "react";
 import TranslationWrapper from "./TranslationWrapper";
 import AnimatedJumbo from "./AnimatedJumbo";
 
-const CV_URL =
-  "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
+const CV_URL = "/Jose-Mauricio-Ocampo-CV.pdf";
 
 const METRIC_KEYS = [
   "cycleTime",

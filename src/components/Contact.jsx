@@ -4,8 +4,7 @@ import { MdWhatsapp, MdEmail, MdLocationOn, MdPhone } from "react-icons/md";
 import TranslationWrapper from "./TranslationWrapper";
 import AnimatedJumbo from "./AnimatedJumbo";
 
-const CV_URL =
-  "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
+const CV_URL = "/Jose-Mauricio-Ocampo-CV.pdf";
 const EMAIL = "maoca2085@gmail.com";
 const LINKEDIN =
   "https://www.linkedin.com/in/jose-mauricio-ocampo-marulanda-92380a81";

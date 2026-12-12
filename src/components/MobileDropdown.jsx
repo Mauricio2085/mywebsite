@@ -6,8 +6,7 @@ import { SettingsDropdown } from "./SettingsDropdown";
 import TranslationWrapper from "./TranslationWrapper";
 import { motion } from "framer-motion";
 
-const CV_URL =
-  "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
+const CV_URL = "/Jose-Mauricio-Ocampo-CV.pdf";
 
 const menuItemClass =
   "hover:text-shadow flex w-full items-center gap-4 border-b border-b-cyan-300 px-4 py-2 text-sm font-medium tracking-wide hover:text-cyan-300";

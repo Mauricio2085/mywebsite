@@ -29,6 +29,8 @@ Open to **remote** roles; **travel for commissioning** OK.
 5. **Capability map** — OT / reliability / software
 6. **Contact** — email, LinkedIn, GitHub, WhatsApp, availability
 
+**CV:** [`/Jose-Mauricio-Ocampo-CV.pdf`](public/Jose-Mauricio-Ocampo-CV.pdf) — on-site file, titled for OT/IT convergence.
+
 Bilingual **ES / EN** (default Spanish).
 
 ---

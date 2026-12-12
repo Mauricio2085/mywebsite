@@ -2,8 +2,7 @@ import React from "react";
 import ThemeHandlerDropdowns from "./ThemeHandlerDropdowns";
 import TranslationWrapper from "./TranslationWrapper";
 
-const CV_URL =
-  "https://drive.google.com/file/d/1fj2d6UDWcFvXW36W7vBSjLvpzcqTvkrl/view?usp=sharing";
+const CV_URL = "/Jose-Mauricio-Ocampo-CV.pdf";
 
 const navLinkClass =
   "hover:text-shadow-light dark:hover:text-shadow ml-8 flex justify-end text-sm font-medium tracking-wide hover:text-cyan-600 dark:hover:text-cyan-300 xl:ml-11";
